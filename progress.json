@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:13:10.949Z",
+  "generated_at": "2026-12-16T09:13:13.658Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -26,6 +26,97 @@
       "last_pushed_at": "2026-07-21T08:50:16.411Z",
       "language": "python",
       "lines": 12
+    },
+    "problem:3": {
+      "kind": "problem",
+      "id": "3",
+      "title": "Reshape Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/3",
+      "path": "problems/0003-reshape-matrix",
+      "first_solved_at": "2026-07-22T08:11:34.375Z",
+      "last_pushed_at": "2026-07-22T08:11:34.375Z",
+      "language": "python",
+      "lines": 12
+    },
+    "problem:4": {
+      "kind": "problem",
+      "id": "4",
+      "title": "Calculate Mean by Row or Column",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/4",
+      "path": "problems/0004-calculate-mean-by-row-or-column",
+      "first_solved_at": "2026-07-22T09:17:21.035Z",
+      "last_pushed_at": "2026-07-22T09:17:21.035Z",
+      "language": "python",
+      "lines": 17
+    },
+    "problem:5": {
+      "kind": "problem",
+      "id": "5",
+      "title": "Scalar Multiplication of a Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/5",
+      "path": "problems/0005-scalar-multiplication-of-a-matrix",
+      "first_solved_at": "2026-07-22T09:38:45.105Z",
+      "last_pushed_at": "2026-07-22T09:38:45.105Z",
+      "language": "python",
+      "lines": 8
+    },
+    "problem:27": {
+      "kind": "problem",
+      "id": "27",
+      "title": "Transformation Matrix from Basis B to C",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/27",
+      "path": "problems/0027-transformation-matrix-from-basis-b-to-c",
+      "first_solved_at": "2026-07-22T10:42:02.878Z",
+      "last_pushed_at": "2026-07-22T10:42:02.878Z",
+      "language": "python",
+      "lines": 10
+    },
+    "problem:35": {
+      "kind": "problem",
+      "id": "35",
+      "title": "Convert Vector to Diagonal Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/35",
+      "path": "problems/0035-convert-vector-to-diagonal-matrix",
+      "first_solved_at": "2026-07-22T10:52:19.459Z",
+      "last_pushed_at": "2026-07-22T10:52:19.459Z",
+      "language": "python",
+      "lines": 5
+    },
+    "problem:65": {
+      "kind": "problem",
+      "id": "65",
+      "title": "Implement Compressed Row Sparse Matrix (CSR) Format Conversion",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/65",
+      "path": "problems/0065-implement-compressed-row-sparse-matrix-csr-format-conversion",
+      "first_solved_at": "2026-07-22T15:22:42.145Z",
+      "last_pushed_at": "2026-07-22T15:22:42.145Z",
+      "language": "python",
+      "lines": 12
+    },
+    "problem:66": {
+      "kind": "problem",
+      "id": "66",
+      "title": "Implement Orthogonal Projection of a Vector onto a Line",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/66",
+      "path": "problems/0066-implement-orthogonal-projection-of-a-vector-onto-a-line",
+      "first_solved_at": "2026-07-22T16:43:40.672Z",
+      "last_pushed_at": "2026-07-22T16:43:40.672Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }
