@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:13:13.658Z",
+  "generated_at": "2026-12-16T09:13:16.559Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -117,6 +117,71 @@
       "last_pushed_at": "2026-07-22T16:43:40.672Z",
       "language": "python",
       "lines": 6
+    },
+    "problem:76": {
+      "kind": "problem",
+      "id": "76",
+      "title": "Calculate Cosine Similarity Between Vectors",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/76",
+      "path": "problems/0076-calculate-cosine-similarity-between-vectors",
+      "first_solved_at": "2026-07-24T10:25:01.428Z",
+      "last_pushed_at": "2026-07-24T10:25:01.428Z",
+      "language": "python",
+      "lines": 7
+    },
+    "problem:83": {
+      "kind": "problem",
+      "id": "83",
+      "title": "Dot Product Calculator",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/83",
+      "path": "problems/0083-dot-product-calculator",
+      "first_solved_at": "2026-07-24T10:27:54.806Z",
+      "last_pushed_at": "2026-07-24T10:27:54.806Z",
+      "language": "python",
+      "lines": 4
+    },
+    "problem:84": {
+      "kind": "problem",
+      "id": "84",
+      "title": "Phi Transformation for Polynomial Features",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/84",
+      "path": "problems/0084-phi-transformation-for-polynomial-features",
+      "first_solved_at": "2026-07-24T11:21:44.044Z",
+      "last_pushed_at": "2026-07-24T11:21:44.044Z",
+      "language": "python",
+      "lines": 11
+    },
+    "problem:118": {
+      "kind": "problem",
+      "id": "118",
+      "title": "Compute the Cross Product of Two 3D Vectors",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/118",
+      "path": "problems/0118-compute-the-cross-product-of-two-3d-vectors",
+      "first_solved_at": "2026-07-24T11:33:27.312Z",
+      "last_pushed_at": "2026-07-24T11:33:27.312Z",
+      "language": "python",
+      "lines": 6
+    },
+    "problem:195": {
+      "kind": "problem",
+      "id": "195",
+      "title": "Matrix Determinant & Trace",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/195",
+      "path": "problems/0195-matrix-determinant-trace",
+      "first_solved_at": "2026-07-24T15:07:24.590Z",
+      "last_pushed_at": "2026-07-24T15:07:24.590Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
