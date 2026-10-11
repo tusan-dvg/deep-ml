@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:13:19.332Z",
+  "generated_at": "2026-12-16T09:13:21.771Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -195,6 +195,84 @@
       "last_pushed_at": "2026-07-25T17:11:34.245Z",
       "language": "python",
       "lines": 11
+    },
+    "problem:14": {
+      "kind": "problem",
+      "id": "14",
+      "title": "Linear Regression Using Normal Equation",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/14",
+      "path": "problems/0014-linear-regression-using-normal-equation",
+      "first_solved_at": "2026-10-11T08:41:06.337Z",
+      "last_pushed_at": "2026-10-11T08:41:06.337Z",
+      "language": "python",
+      "lines": 10
+    },
+    "problem:15": {
+      "kind": "problem",
+      "id": "15",
+      "title": "Linear Regression Using Gradient Descent",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/15",
+      "path": "problems/0015-linear-regression-using-gradient-descent",
+      "first_solved_at": "2026-10-11T09:05:34.686Z",
+      "last_pushed_at": "2026-10-11T09:05:34.686Z",
+      "language": "python",
+      "lines": 26
+    },
+    "problem:16": {
+      "kind": "problem",
+      "id": "16",
+      "title": "Feature Scaling Implementation",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/16",
+      "path": "problems/0016-feature-scaling-implementation",
+      "first_solved_at": "2026-10-11T09:25:39.221Z",
+      "last_pushed_at": "2026-10-11T09:25:39.221Z",
+      "language": "python",
+      "lines": 11
+    },
+    "problem:29": {
+      "kind": "problem",
+      "id": "29",
+      "title": "Random Shuffle of Dataset",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/29",
+      "path": "problems/0029-random-shuffle-of-dataset",
+      "first_solved_at": "2026-10-11T11:50:06.379Z",
+      "last_pushed_at": "2026-10-11T11:50:06.379Z",
+      "language": "python",
+      "lines": 10
+    },
+    "problem:30": {
+      "kind": "problem",
+      "id": "30",
+      "title": "Batch Iterator for Dataset",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/30",
+      "path": "problems/0030-batch-iterator-for-dataset",
+      "first_solved_at": "2026-10-11T12:19:42.805Z",
+      "last_pushed_at": "2026-10-11T12:19:42.805Z",
+      "language": "python",
+      "lines": 17
+    },
+    "problem:34": {
+      "kind": "problem",
+      "id": "34",
+      "title": "One-Hot Encoding of Nominal Values",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/34",
+      "path": "problems/0034-one-hot-encoding-of-nominal-values",
+      "first_solved_at": "2026-10-11T12:56:22.769Z",
+      "last_pushed_at": "2026-10-11T12:56:22.769Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
