@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:13:24.448Z",
+  "generated_at": "2026-12-16T09:13:26.866Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -286,6 +286,32 @@
       "last_pushed_at": "2026-10-13T09:07:29.385Z",
       "language": "python",
       "lines": 7
+    },
+    "problem:21": {
+      "kind": "problem",
+      "id": "21",
+      "title": "Pegasos Kernel SVM Implementation",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/21",
+      "path": "problems/0021-pegasos-kernel-svm-implementation",
+      "first_solved_at": "2026-11-13T12:10:59.775Z",
+      "last_pushed_at": "2026-11-13T12:10:59.775Z",
+      "language": "python",
+      "lines": 45
+    },
+    "problem:19": {
+      "kind": "problem",
+      "id": "19",
+      "title": "Principal Component Analysis (PCA) Implementation",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/19",
+      "path": "problems/0019-principal-component-analysis-pca-implementation",
+      "first_solved_at": "2026-11-13T13:52:18.201Z",
+      "last_pushed_at": "2026-11-13T13:52:18.201Z",
+      "language": "python",
+      "lines": 39
     }
   }
 }
