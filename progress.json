@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:13:26.866Z",
+  "generated_at": "2026-12-16T09:13:29.355Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -312,6 +312,32 @@
       "last_pushed_at": "2026-11-13T13:52:18.201Z",
       "language": "python",
       "lines": 39
+    },
+    "problem:75": {
+      "kind": "problem",
+      "id": "75",
+      "title": "Generate a Confusion Matrix for Binary Classification",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/75",
+      "path": "problems/0075-generate-a-confusion-matrix-for-binary-classification",
+      "first_solved_at": "2026-11-16T11:10:10.787Z",
+      "last_pushed_at": "2026-11-16T11:10:10.787Z",
+      "language": "python",
+      "lines": 11
+    },
+    "problem:20": {
+      "kind": "problem",
+      "id": "20",
+      "title": "Decision Tree Learning",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/20",
+      "path": "problems/0020-decision-tree-learning",
+      "first_solved_at": "2026-11-16T14:52:09.498Z",
+      "last_pushed_at": "2026-11-16T14:52:09.498Z",
+      "language": "python",
+      "lines": 70
     }
   }
 }
