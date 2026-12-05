@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:13:34.335Z",
+  "generated_at": "2026-12-16T09:13:36.976Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -403,6 +403,58 @@
       "last_pushed_at": "2026-12-01T18:06:19.158Z",
       "language": "python",
       "lines": 21
+    },
+    "problem:49": {
+      "kind": "problem",
+      "id": "49",
+      "title": "Implement Adam Optimization Algorithm",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/49",
+      "path": "problems/0049-implement-adam-optimization-algorithm",
+      "first_solved_at": "2026-12-05T18:47:34.887Z",
+      "last_pushed_at": "2026-12-05T18:47:34.887Z",
+      "language": "python",
+      "lines": 18
+    },
+    "problem:1234": {
+      "kind": "problem",
+      "id": "1234",
+      "title": "One SGD Update Step",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1234",
+      "path": "problems/1234-one-sgd-update-step",
+      "first_solved_at": "2026-12-05T19:08:51.592Z",
+      "last_pushed_at": "2026-12-05T19:08:51.592Z",
+      "language": "python",
+      "lines": 15
+    },
+    "problem:1235": {
+      "kind": "problem",
+      "id": "1235",
+      "title": "SGD with Momentum Step",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1235",
+      "path": "problems/1235-sgd-with-momentum-step",
+      "first_solved_at": "2026-12-05T19:11:34.246Z",
+      "last_pushed_at": "2026-12-05T19:11:34.246Z",
+      "language": "python",
+      "lines": 20
+    },
+    "problem:1236": {
+      "kind": "problem",
+      "id": "1236",
+      "title": "One Adam Update Step",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1236",
+      "path": "problems/1236-one-adam-update-step",
+      "first_solved_at": "2026-12-05T19:15:21.004Z",
+      "last_pushed_at": "2026-12-05T19:15:21.004Z",
+      "language": "python",
+      "lines": 25
     }
   }
 }
