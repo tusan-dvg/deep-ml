@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:13:42.023Z",
+  "generated_at": "2026-12-17T10:00:33.241Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -569,7 +569,7 @@
       "url": "https://www.deep-ml.com/problems/1237",
       "path": "problems/1237-batch-a-tensordataset-with-dataloader",
       "first_solved_at": "2026-12-16T09:11:33.770Z",
-      "last_pushed_at": "2026-12-16T09:11:33.770Z",
+      "last_pushed_at": "2026-12-17T10:00:32.691Z",
       "language": "python",
       "lines": 17
     }
